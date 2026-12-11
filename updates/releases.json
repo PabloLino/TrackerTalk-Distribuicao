@@ -4,6 +4,20 @@
   "channel": "stable",
   "releases": [
     {
+      "version": "0.11.3",
+      "published_at": "2026-12-11T14:54:28Z",
+      "installer_url": "https://github.com/PabloLino/TrackerTalk-Distribuicao/releases/download/v0.11.3/TrackerTalk-Setup-0.11.3.exe",
+      "release_notes_url": "https://github.com/PabloLino/TrackerTalk-Distribuicao/releases/tag/v0.11.3",
+      "sha256": "78CFDD983F70F7C5F367156BD66BD3752FACC484A9C93EE44977EEDC27512E78",
+      "size": 15248974,
+      "minimum_windows": "10",
+      "architecture": "x64",
+      "data_schema": 1,
+      "license": "Licença de Uso Gratuito do TrackerTalk 1.0",
+      "supported": true,
+      "summary": "Corrige a continuidade no Claude Code e preserva a instrução completa ao abrir pelo Windows."
+    },
+    {
       "version": "0.11.2",
       "published_at": "2026-11-03T19:21:40Z",
       "installer_url": "https://github.com/PabloLino/TrackerTalk-Distribuicao/releases/download/v0.11.2/TrackerTalk-Setup-0.11.2.exe",
